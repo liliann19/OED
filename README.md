@@ -55,4 +55,4 @@ If you think there is a security concern in the OED software, the please visit o
 
 To contact us, see our [contact web page](https://openenergydashboard.org/contact/) or open an issue on GitHub.
 
-.
+..
